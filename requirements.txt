@@ -1,0 +1,16 @@
+# Core (nnU-Net pipeline)
+nnunetv2
+nibabel
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+torch            # install the build that matches your CUDA version
+awscli           # only needed to download the data from OpenNeuro
+
+# Skull stripping
+hd-bet
+
+# Swin UNETR comparison model
+monai==1.3.2
