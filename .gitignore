@@ -1,0 +1,17 @@
+# Data and nnU-Net working folders (large; regenerate with the notebook)
+ds004199/
+nnUNet_raw/
+nnUNet_preprocessed/
+nnUNet_results/
+*.nii
+*.nii.gz
+*.npz
+*.pth
+*.pt
+*.ckpt
+
+# Python / notebooks
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
